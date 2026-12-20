@@ -51,7 +51,9 @@ The current build is an early playtest. Some mechanics and assets are incomplete
 
 ## Community testing
 
-Help shape the game by sharing bugs, balancing concerns and suggestions through the [official community QA form](https://forms.gle/gph3g8Fqfb4njpCXA). Include your game version, steps to reproduce, expected and actual behavior, and screenshots or logs when available.
+If you play, and want to participate in the development. Use the [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6).
+
+Help shape the game by sharing bugs, balancing concerns and suggestions through the Discord Forums.. Include your game version, steps to reproduce, expected and actual behavior, and screenshots or logs when available.
 
 ## Development direction
 
