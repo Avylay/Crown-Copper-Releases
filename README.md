@@ -6,20 +6,19 @@ Crown & Copper is an independently developed medieval economic simulation and th
 
 ## Download & play
 
-> [!IMPORTANT]
-> **v0.4.3-qa.2 — Bringing Ashwick to Life** has been prepared for community testing. The new archive is awaiting publication on GitHub Releases. Until it is published, QA.1 remains the downloadable build.
-
-**[⬇ Download Crown & Copper v0.4.3-qa.1 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.1/v0.4.3-qa.1.rar)**
+**[⬇ Download Crown & Copper v0.4.3-qa.2 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.2/v0.4.3-qa.2.rar)**
 
 | Currently published build | Details |
 | --- | --- |
-| Version | v0.4.3 — Crime, Consequences & Combat |
+| Version | v0.4.3-qa.2 — Bringing Ashwick to Life |
 | Release channel | Pre-alpha / Community QA |
 | Platform | Windows 64-bit |
-| Archive | RAR, approximately 134 MB |
+| Archive | RAR, approximately 135 MB |
 | Published | December 20, 2026 |
 
-[Release notes](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-20.md)
+[Release notes](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-20.md)
+
+Previous build for regression testing: [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
 
 ### Installation
 
@@ -30,7 +29,7 @@ Crown & Copper is an independently developed medieval economic simulation and th
 
 Keep the executable, its matching DATA folder and all accompanying runtime files together. Unity is not required to play the compiled game. Back up any important saves before testing a new build.
 
-## Upcoming community QA build — v0.4.3-qa.2
+## Current community QA build — v0.4.3-qa.2
 
 **Bringing Ashwick to Life** — December 20, 2026
 
@@ -40,7 +39,7 @@ Keep the executable, its matching DATA folder and all accompanying runtime files
 | Release channel | Pre-alpha / Community QA |
 | Platform | Windows 64-bit |
 | Archive | `v0.4.3-qa.2.rar` (approximately 135 MB) |
-| Status | Build prepared; GitHub release upload pending |
+| Status | Published pre-release |
 
 ### What's new in QA.2
 
