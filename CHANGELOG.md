@@ -2,6 +2,36 @@
 
 This file tracks public Crown & Copper releases. Pre-release builds are intended for community testing and are not considered stable releases.
 
+## [v0.4.3-qa.2](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) — 2026-12-20
+
+**Bringing Ashwick to Life** — second public community QA pre-release.
+
+### Added
+- NPC occupations, designated workplaces, working periods and breaks.
+- NPC identity information and four basic dialogue options.
+- Cinematic conversations with automatic player positioning, mutual rotation and two-character framing.
+- Configurable third-person and conversation cameras.
+- Kingdom Clock, persistent world time and dynamic directional sunlight.
+
+### Changed
+- NPC occupational behavior resumes after combat and conversations.
+- Conversation staging uses collision-aware movement and camera clearance checks.
+- World time progresses during gameplay; economic day advancement remains manual.
+
+### Fixed
+- Apparent NPC teleportation caused by incorrect model positioning.
+- Bandit attacks through obstacles and across excessive vertical distances.
+- Crowd displacement, camera framing and running animation issues during conversations.
+- Missing Terrain tree prefab reference.
+
+### Known issues and limitations
+- Direct3D12 resource warning remains under investigation.
+- Full NPC daily schedules, residences, guard shifts and the menu/graphics overhaul remain in development.
+- Community regression testing is ongoing.
+
+### Download
+[Windows Community QA archive (RAR)](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.2/v0.4.3-qa.2.rar) · [Development log](devlogs/2026-12-20.md)
+
 ## [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1) — 2026-12-20
 
 **Crime, Consequences & Combat** — first public GitHub pre-release; part of v0.4, A Living Kingdom.
