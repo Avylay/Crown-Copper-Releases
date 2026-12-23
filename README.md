@@ -1,6 +1,6 @@
 # Crown & Copper
 
-> **Build your fortune. Earn your title. Establish your dynasty.**
+> **“You are born a commoner. What you become is entirely your decision.”**
 
 Crown & Copper is an independently developed medieval economic simulation and third-person RPG, built around business ownership, agriculture, social progression and player freedom.
 
@@ -16,7 +16,7 @@ Crown & Copper is an independently developed medieval economic simulation and th
 | Archive | RAR, approximately 135 MB |
 | Published | December 20, 2026 |
 
-[Release notes](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-20.md)
+[Release notes](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-20.md) · [Development roadmap](ROADMAP.md)
 
 Previous build for regression testing: [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
 
