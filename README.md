@@ -6,19 +6,19 @@ Crown & Copper is an independently developed medieval economic simulation and th
 
 ## Download & play
 
-**[⬇ Download Crown & Copper v0.4.3-qa.2 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.2/v0.4.3-qa.2.rar)**
+**[⬇ Download Crown & Copper v0.4.3-qa.3 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
 
 | Currently published build | Details |
 | --- | --- |
-| Version | v0.4.3-qa.2 — Bringing Ashwick to Life |
+| Version | v0.4.3-qa.3 — The Daily Lives of Ashwick |
 | Release channel | Pre-alpha / Community QA |
 | Platform | Windows 64-bit |
-| Archive | RAR, approximately 135 MB |
-| Published | December 20, 2026 |
+| Archive | RAR, approximately 138.48 MB |
+| Published | December 24, 2026 |
 
-[Release notes](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-23.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-24.md) · [Development roadmap](ROADMAP.md)
 
-Previous build for regression testing: [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
+Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
 
 ### Installation
 
@@ -29,44 +29,45 @@ Previous build for regression testing: [v0.4.3-qa.1](https://github.com/Avylay/C
 
 Keep the executable, its matching DATA folder and all accompanying runtime files together. Unity is not required to play the compiled game. Back up any important saves before testing a new build.
 
-## Current community QA build — v0.4.3-qa.2
+## Current community QA build — v0.4.3-qa.3
 
-**Bringing Ashwick to Life** — December 20, 2026
+**The Daily Lives of Ashwick** — December 24, 2026
 
 | Build details | Information |
 | --- | --- |
-| Version tag | `v0.4.3-qa.2` |
+| Version tag | `v0.4.3-qa.3` |
 | Release channel | Pre-alpha / Community QA |
 | Platform | Windows 64-bit |
-| Archive | `v0.4.3-qa.2.rar` (approximately 135 MB) |
+| Archive | `v0.4.3-qa.3.rar` (approximately 138.48 MB) |
 | Status | Published pre-release |
 
-### What's new in QA.2
+### What's new in QA.3
 
-- NPC occupations, workplace navigation, working periods and breaks.
-- NPC identity information and four basic dialogue options using F.
-- Cinematic conversations with automatic player positioning, mutual character rotation and two-character camera framing.
-- Customizable third-person and conversation cameras, improved animation handling and crowd stability.
-- Kingdom Clock with configurable time progression, time saving/loading and dynamic directional sunlight.
-- Navigation, combat and terrain tree reference fixes.
+- Occupation-specific routines, residential destinations, breaks and leisure activities for employed citizens.
+- Morning, meal, town-visit, wandering and residential routines for unemployed citizens.
+- Morning, afternoon and overnight guard shifts, with off-duty residences.
+- NPC activity labels and routine recovery after combat and cinematic conversations.
+- Four wheat growth stages and individual collectible bundles in configured fields; partially collected harvests persist on save/load.
+- Interactive Copperwind Mill: hold E to turn or Q to reverse; a complete net turn converts six wheat into twelve bread.
+- Farming and milling script consolidation, Unity compatibility fixes and integration regression testing.
 
-Full NPC daily schedules, residential routines, guard shift rotations and the menu/graphics overhaul remain in development. Economic day advancement remains manual.
+Phase 7 is accepted according to developer testing (all eight automated suites and 48 final manual checks passed). Community QA is open. Economic day advancement remains manual; dedicated activity animations, separate flour production and the UI/graphics overhaul are planned.
 
-### QA.2 testing priorities
+### QA.3 testing priorities
 
-- Check occupational behavior and recovery after combat or conversation.
-- Test conversations from different distances, angles and near obstacles.
-- Check camera framing, idle animations and restoration of normal controls.
-- Verify the clock, day/night lighting and time persistence after saving and loading.
-- Check for navigation, collision, combat or graphics regressions.
+- Observe citizen schedules, residential navigation, guard shifts and overnight patrols.
+- Test combat and conversations, including recovery of NPC routines and restoration of player controls.
+- Grow, harvest and collect wheat bundles; save and reload a partially collected harvest.
+- Check Copperwind production, including incomplete turns, insufficient wheat and interrupted interactions.
+- Test business finances, land leases, save/load, building collision, performance and graphics stability.
 
-See the [December 20 development log](devlogs/2026-12-20.md) for the full development report. Report the exact build tag with each issue so QA.1 and QA.2 feedback can be distinguished.
+See the [December 24 development log](devlogs/2026-12-24.md) and [changelog](CHANGELOG.md) for details. Report the exact build tag with every issue.
 
 ## Explore Ashwick
 
 - **Business and economy:** purchase businesses, trade products, manage stock and build wealth.
-- **Agriculture and land:** plant and harvest crops, compete for monthly land leases and develop your holdings.
-- **A living kingdom:** discover a growing settlement with individual NPC identities, wandering villagers, patrolling guards and hostile bandits.
+- **Agriculture and land:** grow crops, collect harvested wheat bundles, operate Copperwind Mill, compete for monthly land leases and develop your holdings.
+- **A living kingdom:** discover a growing settlement with individual NPC identities, scheduled citizen routines, rotating guard shifts and hostile bandits.
 - **Combat and crime:** fight, block, encounter NPC retaliation, and experience the consequences of criminal actions through witnesses and guard intervention.
 
 The current build is an early playtest. Some mechanics and assets are incomplete or subject to change. Known areas under investigation include NPC navigation, guard patrols, vegetation, graphics resource loading and combat balance.
@@ -81,7 +82,9 @@ The current build is an early playtest. Some mechanics and assets are incomplete
 | Jump | Space |
 | Attack / mugging | Left mouse button |
 | Block | R |
-| Interact | F |
+| Interact / collect wheat | F |
+| Turn mill crank | Hold E |
+| Reverse mill crank | Hold Q |
 | Ledger | Tab |
 
 ## Community testing
@@ -93,7 +96,7 @@ Help shape the game by sharing bugs, balancing concerns and suggestions through 
 
 ## Development direction
 
-Upcoming milestones include expanded law enforcement, deeper NPC routines, industry and production, merchant logistics, nobility and dynasty systems, and eventually multiplayer. These are planned features, not promises of release dates.
+Phase 7 daily routines are complete. Next milestones include final stabilization, UI and graphics improvements, expanded law enforcement, survival, commoner wage labor, industry and production, property and business management, politics, dynasty systems and eventually multiplayer. See the [development roadmap](ROADMAP.md) for the full plan. These are planned features, not promises of release dates.
 
 This repository is the public distribution hub for Crown & Copper. It is not the Unity development source repository.
 
