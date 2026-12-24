@@ -2,7 +2,7 @@
 
 > **“You are born a commoner. What you become is entirely your decision.”**
 
-**Official motto | Roadmap revision: December 23, 2026**
+**Official motto | Roadmap revision: December 24, 2026**
 
 Crown & Copper is an independently developed medieval economic simulation and third-person RPG built around freedom of choice, personal survival, employment, commerce, property, crime, politics and generational legacy.
 
@@ -16,14 +16,14 @@ The player is not required to become wealthy, noble or powerful. A life as a com
 | Item | Status |
 | --- | --- |
 | Development stage | Pre-alpha |
-| Current public build | [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) |
+| Current public build | [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) |
 | Current local milestone | v0.4.3 — Crime, Consequences & Combat |
-| Latest accepted phase | Phase 7C — Employed Citizen Daily Routines (24/24 developer acceptance checks reported passed) |
-| Current assignment | Phase 7D — Unemployed Citizen Daily Routines; final acceptance pending |
+| Latest accepted phase | Phase 7 — Daily Routines (11/11 major objectives accepted; all eight automated suites and 48 final manual checks reported passed) |
+| Current assignment | Phase 8 — Final Stabilization; formal closure pending, then Phase 8.1 |
 | Primary platform | Windows, single-player |
 | Future multiplayer | Planned, subject to single-player stability and technical feasibility |
 
-[Download current QA build](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.2/v0.4.3-qa.2.rar) · [Changelog](CHANGELOG.md) · [Development log](devlogs/2026-12-20.md) · [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6)
+[Download current QA build](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar) · [Changelog](CHANGELOG.md) · [Development log](devlogs/2026-12-24.md) · [Official Player QA Form](https://forms.gle/YpqoURytXAsktKRk6)
 
 ## Historical milestones
 
@@ -75,19 +75,19 @@ Existing farming, economy, land leasing, combat, NPC identities, navigation, cri
 | 6 | Cinematic NPC Interactions | Complete |
 | 7A–B | Kingdom Clock and Day/Night Lighting | Complete |
 | 7C | Employed Citizen Daily Routines | Accepted |
-| 7D | Unemployed Citizen Daily Routines | In development; acceptance pending |
-| 7E | Guard Shift Schedules | Planned |
-| 7F | Full NPC Routine Integration and Regression | Planned |
-| 8 | Final Stabilization | Partially complete |
+| 7D | Unemployed Citizen Daily Routines | Accepted (31/31) |
+| 7E | Guard Shift Schedules | Accepted (31/31) |
+| 7F | Full NPC Routine Integration and Regression | Accepted (48/48 manual; 8/8 automated suites) |
+| 8 | Final Stabilization | In progress; formal closure pending |
 | 8.1 | UI and Graphics Improvements | Planned |
 
-Remaining work includes residential, meal and leisure routines for unemployed NPCs; guard patrol shifts; recovery after combat and conversations; final integration; and a refreshed main menu, options menu, HUD and ledger. The Direct3D12 resource warning remains under investigation.
+Phase 7 was accepted on December 24, 2026. The daily routines, guard rotations and integration work are complete according to developer testing. Physical wheat growth, manual bundle collection and interactive Copperwind milling were also integrated and accepted through Phase 7F. Seven of the original eight v0.4 phases are accepted (87.5% of that roadmap). Remaining work includes formal Phase 8 stabilization closure and Phase 8.1 improvements to the main menu, options, HUD and ledger. Monitor Direct3D12 and shader issues if they recur.
 
 **Developer acceptance:** Schedule boundaries, navigation ownership, interruption recovery, saved-time behavior, economy regression, standalone launch and graphics diagnostics.
 
 **Community QA:** Believability of NPC routines, interaction usability, camera behavior, combat balance, nighttime visibility and performance.
 
-**Proposed next QA build:** `v0.4.3-qa.3 — The Daily Lives of Ashwick`, after technical acceptance of the remaining routine systems and standalone verification.
+**Published QA build:** [v0.4.3-qa.3 — The Daily Lives of Ashwick](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) (December 24, 2026). Developer acceptance has been reported; community QA remains open. Prior releases remain available.
 
 ## v0.4.4 — The King's Justice
 
@@ -296,10 +296,11 @@ Test outcomes remain pending until verified. A released build is not automatical
 
 ## Immediate priorities
 
-- [ ] Formally accept Phase 7D — Unemployed Citizen Daily Routines.
-- [ ] Complete Phase 7E — Guard Shift Schedules.
-- [ ] Complete Phase 7F — Full Integration and Regression.
-- [ ] Verify a standalone build and prepare the next community QA release.
+- [x] Formally accept Phase 7D — Unemployed Citizen Daily Routines.
+- [x] Complete Phase 7E — Guard Shift Schedules.
+- [x] Complete Phase 7F — Full Integration and Regression.
+- [x] Verify a standalone build and publish QA.3.
+- [ ] Gather QA.3 community feedback and address release-blocking regressions.
 - [ ] Complete Phase 8 — Final Stabilization.
 - [ ] Complete Phase 8.1 — UI and Graphics Improvements.
 - [ ] Begin v0.4.4 — The King's Justice only after the current milestone is accepted.
