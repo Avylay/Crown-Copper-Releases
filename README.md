@@ -2,7 +2,7 @@
 
 > **“You are born a commoner. What you become is entirely your decision.”**
 
-Crown & Copper is an independently developed medieval economic simulation and third-person RPG, built around business ownership, agriculture, social progression and player freedom.
+Crown & Copper is an independently developed medieval economic simulation and third-person RPG centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
 
 ## Download & play
 
@@ -16,7 +16,7 @@ Crown & Copper is an independently developed medieval economic simulation and th
 | Archive | RAR, approximately 138.48 MB |
 | Published | December 24, 2026 |
 
-[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-24.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-25.md) · [Development roadmap](ROADMAP.md)
 
 Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
 
@@ -96,7 +96,22 @@ Help shape the game by sharing bugs, balancing concerns and suggestions through 
 
 ## Development direction
 
-Phase 7 daily routines are complete. Next milestones include final stabilization, UI and graphics improvements, expanded law enforcement, survival, commoner wage labor, industry and production, property and business management, politics, dynasty systems and eventually multiplayer. See the [development roadmap](ROADMAP.md) for the full plan. These are planned features, not promises of release dates.
+The original v0.4 — A Living Kingdom milestone has reached internal developer acceptance. Development has moved into **v0.4.4 — The King's Justice**, with two of eight phases accepted. The current assignment is KJ-03 — Offenses, Witnesses & Evidence, following project recovery and regression verification. Community QA remains open for v0.4.3-qa.3.
+
+### The future of Crown & Copper
+
+- **Commoner life and economic freedom:** survival, wage labor, professions, production, property and business ownership.
+- **Independent NPCs:** personal memories, beliefs, ambitions, relationships and earned loyalty.
+- **Noble command and politics:** territorial authority, delegated responsibilities, rival houses and independent political interests.
+- **Military careers and persistent warfare:** recruitment, service-based advancement, military leadership, territorial conflicts and their economic consequences.
+- **Justice and criminal progression:** faction-specific reputation, legal consequences and alternative careers.
+- **Living Menu System:** a real-time menu reflecting the player's character and circumstances, with seamless Continue where safe.
+- **Dynasty and legacy:** family, inheritance, succession and generational progression.
+- **Optional multiplayer:** planned after the singleplayer foundations are sufficiently stable.
+
+These are development objectives, not features currently available in QA.3 or promises of release dates. Planned command sizes, implementation stages and release assignments remain subject to balancing, performance and technical acceptance.
+
+Read the [updated master development roadmap](ROADMAP.md) and the [Christmas community devlog — A Kingdom That Lives Without You](devlogs/2026-12-25.md) for the expanded vision.
 
 This repository is the public distribution hub for Crown & Copper. It is not the Unity development source repository.
 
