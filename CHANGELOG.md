@@ -1,6 +1,12 @@
 # Changelog
 
-This file tracks public Crown & Copper releases. Pre-release builds are intended for community testing and are not considered stable releases.
+This file tracks public The Commoner's Legacy releases, including historical releases published as Crown & Copper. Pre-release builds are intended for community testing and are not considered stable releases.
+
+## Project identity update — 2026-12-26
+
+- Crown & Copper is now officially The Commoner's Legacy. The official motto, existing development history, roadmap scope, version sequence and QA policy remain unchanged.
+- This is a documentation and branding transition, not a new playable build or gameplay patch. Earlier release titles, tags, archives and executable names remain as originally published.
+- Read the [official announcement](devlogs/2026-12-26.md) and [release continuity notes](docs/RELEASES.md).
 
 ## [v0.4.3-qa.3](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) — 2026-12-24
 

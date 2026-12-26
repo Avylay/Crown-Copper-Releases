@@ -1,12 +1,16 @@
-# Crown & Copper
+# The Commoner's Legacy
+
+**Formerly Crown & Copper — official identity adopted December 26, 2026.**
+
+The same project, development history, roadmap and public QA releases continue under the new name. Existing builds may still display Crown & Copper or use the original executable name. See the [official rebranding announcement](devlogs/2026-12-26.md).
 
 > **“You are born a commoner. What you become is entirely your decision.”**
 
-Crown & Copper is an independently developed medieval economic simulation and third-person RPG centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
+The Commoner's Legacy is an independently developed medieval economic simulation and third-person RPG centered on freedom of choice, agriculture, commerce, social progression and the ambition of a living kingdom shaped by independent citizens, political authority, military service and generational legacy.
 
 ## Download & play
 
-**[⬇ Download Crown & Copper v0.4.3-qa.3 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
+**[⬇ Download The Commoner's Legacy v0.4.3-qa.3 for Windows](https://github.com/Avylay/Crown-Copper-Releases/releases/download/v0.4.3-qa.3/v0.4.3-qa.3.rar)**
 
 | Currently published build | Details |
 | --- | --- |
@@ -16,7 +20,7 @@ Crown & Copper is an independently developed medieval economic simulation and th
 | Archive | RAR, approximately 138.48 MB |
 | Published | December 24, 2026 |
 
-[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-25.md) · [Development roadmap](ROADMAP.md)
+[Release page](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.3) · [All releases](https://github.com/Avylay/Crown-Copper-Releases/releases) · [Changelog](CHANGELOG.md) · [Latest development log](devlogs/2026-12-26.md) · [Development roadmap](ROADMAP.md)
 
 Previous builds for regression testing: [v0.4.3-qa.2 — Bringing Ashwick to Life](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.2) · [v0.4.3-qa.1](https://github.com/Avylay/Crown-Copper-Releases/releases/tag/v0.4.3-qa.1).
 
@@ -98,7 +102,7 @@ Help shape the game by sharing bugs, balancing concerns and suggestions through 
 
 The original v0.4 — A Living Kingdom milestone has reached internal developer acceptance. Development has moved into **v0.4.4 — The King's Justice**, with two of eight phases accepted. The current assignment is KJ-03 — Offenses, Witnesses & Evidence, following project recovery and regression verification. Community QA remains open for v0.4.3-qa.3.
 
-### The future of Crown & Copper
+### The future of The Commoner's Legacy
 
 - **Commoner life and economic freedom:** survival, wage labor, professions, production, property and business ownership.
 - **Independent NPCs:** personal memories, beliefs, ambitions, relationships and earned loyalty.
@@ -113,6 +117,8 @@ These are development objectives, not features currently available in QA.3 or pr
 
 Read the [updated master development roadmap](ROADMAP.md) and the [Christmas community devlog — A Kingdom That Lives Without You](devlogs/2026-12-25.md) for the expanded vision.
 
-This repository is the public distribution hub for Crown & Copper. It is not the Unity development source repository.
+See [community contribution guidelines](CONTRIBUTING.md), [release continuity](docs/RELEASES.md) and [licensing and branding notes](docs/LICENSING.md).
+
+This repository is the public distribution hub for The Commoner's Legacy. It is not the Unity development source repository.
 
 **Your fortune. Your choices. Your legacy.**

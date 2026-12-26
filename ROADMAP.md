@@ -1,9 +1,12 @@
-# Crown & Copper — Master Roadmap to v1.0
+# The Commoner's Legacy — Master Roadmap to v1.0
+
+**Formerly Crown & Copper.** The official project identity changed on December 26, 2026; all existing design scope, phase IDs, historical acceptance and release numbering remain intact.
 
 **Design baseline:** December 25, 2026  
+**Branding revision:** December 26, 2026  
 **Revision:** Integrated Unity, Blender and Animation roadmap — developer-approved for publication  
 **Current stage:** Pre-alpha  
-**Release target:** v1.0 — Crown & Copper (date not announced)
+**Release target:** v1.0 — The Commoner's Legacy (date not announced)
 
 > **“You are born a commoner. What you become is entirely your decision.”**
 
@@ -25,7 +28,7 @@
 
 ## 1. Vision and release direction
 
-Crown & Copper is a medieval sandbox RPG and living kingdom simulation centered on individual freedom, survival, economic opportunity, independent NPCs, military service, political authority and generational legacy. The kingdom is intended to exist independently of the player: citizens work and form relationships, merchants compete, resources circulate, nobles pursue their own interests and conflicts can unfold without player participation.
+The Commoner's Legacy is a medieval sandbox RPG and living kingdom simulation centered on individual freedom, survival, economic opportunity, independent NPCs, military service, political authority and generational legacy. The kingdom is intended to exist independently of the player: citizens work and form relationships, merchants compete, resources circulate, nobles pursue their own interests and conflicts can unfold without player participation.
 
 Every new campaign is intended to begin with a homeless, unemployed commoner who owns no residence, land or business. Players may camp, seek work, learn professions, trade, own property, serve in the military, pursue political authority or enter the fictional underworld. Progression is voluntary; a peaceful commoner life is a valid outcome. Existing campaigns and the legacy development starting scenario must be preserved through migration.
 
@@ -72,7 +75,7 @@ Version anchors are retained from the existing public roadmap. Gate labels C0–
 | v0.7.4 — Legacy of Blood (C6) | Family/dynasty, succession; advanced regional markets, settlement growth and ecology by readiness | B4: estates, heirlooms, ceremony kit; age rigs after detailed design | A4: ceremonies, family interactions, age-compatible clips | Eligible heir continuation; no heir ends singleplayer campaign; asset/liability transfer, separate office/skill inheritance |
 | v0.8 — A Kingdom Together (C7) | MRA-07–16 full multiplayer integration target, after authority and singleplayer proof | Shared assets, optimized networked world presentation | State synchronization, paired interactions, reconnect and animation LOD | Actual multiplayer concurrency, permission/security, reconnect, local parity and performance; stack/player limit not chosen |
 | v0.9 — The Great Refinement (C8) | Cross-system balance, accessibility, onboarding, save migration, performance, content refinement | Consistent art, materials, LODs, colliders, variety and licensed export inventory | Clip variety, retargeting, transitions, sounds, crowds and accessibility | Extended playthroughs, repeatable standalone tests, release-blocking defects closed |
-| v1.0 — Crown & Copper (C8) | Release only agreed, accepted scope | Final integrated, licensed and optimized assets | Final integrated, licensed and verified clips | Developer sign-off, community QA review, distribution/installation and support readiness |
+| v1.0 — The Commoner's Legacy (C8) | Release only agreed, accepted scope | Final integrated, licensed and optimized assets | Final integrated, licensed and verified clips | Developer sign-off, community QA review, distribution/installation and support readiness |
 | Cross-version: Living Menu (MM-01–09) | Approved, deferred; safe Continue and actual saved character, character creation, settings, future multiplayer | Reuse living marketplace, character wardrobe and progression environments | Idle/walk/turn/vendor, safe camera and transition presentation | Menu never changes authoritative gameplay or grants immunity/teleportation; unsafe saves preserve danger |
 
 ## 4. Proposed v1.0 release scope and acceptance gates
@@ -873,4 +876,4 @@ This roadmap reconciles the three supplied December 25, 2026 planning documents:
 
 > **You are born a commoner. What you become is entirely your decision.**
 
-— Crown & Copper Development
+— The Commoner's Legacy Development
